@@ -1,14 +1,24 @@
 {
-  "fetched_at": "2026-11-28T08:50:53.1772914Z",
-  "token_fingerprint": "ffdb77ae",
+  "fetched_at": "2026-12-02T02:17:14.6372626Z",
+  "token_fingerprint": "c1e0e033",
   "posts": [
+    {
+      "media_id": "18437701069144961",
+      "permalink": "https://www.instagram.com/p/Dgbdfp8lgIj/",
+      "posted": "2026-12-02T02:16:37+00:00",
+      "title": "유연근무나 출산·양육 지원 제도를 운영하고 가족친화인증을 준비 중이라면, 최신 공고에서 기업 유형에 맞는 제출서류를 확인하세요.",
+      "comments_count": 0,
+      "comments": []
+    },
     {
       "media_id": "17918739351556090",
       "permalink": "https://www.instagram.com/p/DgR3Su_FdIw/",
       "posted": "2026-11-28T08:49:38+00:00",
       "title": "여행사 창업을 준비하신다면 어떤 고객을 대상으로 어디까지 여행을 기획할지 먼저 정리하세요. 여행업의 구분은 여행 지역과 이용 대상에 따라 달라집니다.",
-      "comments_count": 0,
-      "comments": []
+      "comments_count": 1,
+      "comments": [],
+      "raw_response": "{\"data\":[],\"paging\":{\"cursors\":{\"before\":\"QVFIVHhDVWk5WVUyN0Vjb3JJdWk1ZA3VoUElnLXpCU1A0ZA0wxOE02T1ZAkMmEzcWhTNFhfVkVDdlA1QlEzWUZAoenpQNk13dmNxUC0zRlUyWGY0WW53UXRFS2tn\",\"after\":\"QVFIVHhDVWk5WVUyN0Vjb3JJdWk1ZA3VoUElnLXpCU1A0ZA0wxOE02T1ZAkMmEzcWhTNFhfVkVDdlA1QlEzWUZAoenpQNk13dmNxUC0zRlUyWGY0WW53UXRFS2tn\"}}}",
+      "raw_expand": "{\"id\":\"17918739351556090\"}"
     },
     {
       "media_id": "18391318234239012",
@@ -73,14 +83,6 @@
       "permalink": "https://www.instagram.com/p/DgIkUsuCUgZ/",
       "posted": "2026-11-24T18:10:41+00:00",
       "title": "헬스장의 운동전용면적이 정확히 300㎡라면 체육지도자 1명 이상, 301㎡라면 2명 이상이 필요합니다. 기구를 배치하기 전 도면에 운동 공간과 접수대·탈의실을 구분해 표시해 보세요.",
-      "comments_count": 0,
-      "comments": []
-    },
-    {
-      "media_id": "18455310697122872",
-      "permalink": "https://www.instagram.com/p/DgIWpdOlmKd/",
-      "posted": "2026-11-24T16:11:13+00:00",
-      "title": "출판사 이름을 바꾸고 첫 책을 준비 중이라면 인쇄 일정과 변경신고 기한을 따로 확인하세요. 신고한 출판사 명칭이 바뀌면 변경된 날부터 20일 이내에 소재지 관할 지자체에 변경신고서를 제출해야 합니다. 기존 출판사 신고확인증을 꺼내 변경 전후 명칭을 대조하고 신고서에 첨부하세요.",
       "comments_count": 0,
       "comments": []
     }
