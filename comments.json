@@ -1,7 +1,15 @@
 {
-  "fetched_at": "2026-12-02T04:19:10.0028229Z",
+  "fetched_at": "2026-12-02T06:21:15.3098807Z",
   "token_fingerprint": "c1e0e033",
   "posts": [
+    {
+      "media_id": "18118709081332220",
+      "permalink": "https://www.instagram.com/p/Dgb5bqglAQF/",
+      "posted": "2026-12-02T06:20:42+00:00",
+      "title": "카센터 창업을 계획하신다면 점포 계약 전에 예정된 정비 작업과 자동차전문정비업의 등록 범위를 대조하세요. 자동차관리사업을 하려면 업종에 맞는 등록 절차가 필요합니다.",
+      "comments_count": 0,
+      "comments": []
+    },
     {
       "media_id": "18110642174573113",
       "permalink": "https://www.instagram.com/p/DgbrdYJFido/",
@@ -77,14 +85,6 @@
       "comments": [],
       "raw_response": "{\"data\":[],\"paging\":{\"cursors\":{\"before\":\"QVFIVE1id2Y2Ni16ZAW5LR25vcVpwanVPRUV5VmZAUSDFhOXJiejc1bDVlNjNEdGt4UldlWWFKRW1kNmFUUjE1aEh5TjJ3MzgtT05ldFNIeHVWd05ndTRGa3RB\",\"after\":\"QVFIVE1id2Y2Ni16ZAW5LR25vcVpwanVPRUV5VmZAUSDFhOXJiejc1bDVlNjNEdGt4UldlWWFKRW1kNmFUUjE1aEh5TjJ3MzgtT05ldFNIeHVWd05ndTRGa3RB\"}}}",
       "raw_expand": "{\"id\":\"17998657773062650\"}"
-    },
-    {
-      "media_id": "18091174301322569",
-      "permalink": "https://www.instagram.com/p/DgJ6kg5HCQ3/",
-      "posted": "2026-11-25T06:44:21+00:00",
-      "title": "해외여행 중 마음에 든 관엽식물을 발견했다면, 결제하기 전에 식물의 이름과 재배국을 확인하세요. 품목과 재배국에 따라 반입이 제한될 수 있고, 흙이나 흙이 붙은 식물은 원칙적으로 반입할 수 없습니다.",
-      "comments_count": 0,
-      "comments": []
     }
   ]
 }
