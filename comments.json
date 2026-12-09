@@ -1,7 +1,15 @@
 {
-  "fetched_at": "2026-12-08T02:04:26.8551269Z",
+  "fetched_at": "2026-12-09T07:32:06.4698038Z",
   "token_fingerprint": "c1e0e033",
   "posts": [
+    {
+      "media_id": "18118339550598309",
+      "permalink": "https://www.instagram.com/p/DguDAV9kb8j/",
+      "posted": "2026-12-09T07:30:43+00:00",
+      "title": "일반음식점 영업신고 전, 점포 계약부터 서두르지 마세요",
+      "comments_count": 0,
+      "comments": []
+    },
     {
       "media_id": "18118514537332624",
       "permalink": "https://www.instagram.com/p/Dgq4ursjMwb/",
@@ -75,14 +83,6 @@
       "comments": [],
       "raw_response": "{\"data\":[],\"paging\":{\"cursors\":{\"before\":\"QVFIVHhDVWk5WVUyN0Vjb3JJdWk1ZA3VoUElnLXpCU1A0ZA0wxOE02T1ZAkMmEzcWhTNFhfVkVDdlA1QlEzWUZAoenpQNk13dmNxUC0zRlUyWGY0WW53UXRFS2tn\",\"after\":\"QVFIVHhDVWk5WVUyN0Vjb3JJdWk1ZA3VoUElnLXpCU1A0ZA0wxOE02T1ZAkMmEzcWhTNFhfVkVDdlA1QlEzWUZAoenpQNk13dmNxUC0zRlUyWGY0WW53UXRFS2tn\"}}}",
       "raw_expand": "{\"id\":\"17918739351556090\"}"
-    },
-    {
-      "media_id": "18391318234239012",
-      "permalink": "https://www.instagram.com/p/DgPPvxmFohl/",
-      "posted": "2026-11-27T08:25:35+00:00",
-      "title": "상가 계약을 검토 중이라면 현재 건축물대장에 기록된 용도와 실제 사용 상태부터 확인하세요. 새로 하려는 영업을 그 장소에서 할 수 있는지는 임대차 계약 전에 살펴보는 편이 좋습니다.",
-      "comments_count": 0,
-      "comments": []
     }
   ]
 }
