@@ -1,7 +1,7 @@
 name: Post to Threads
 
 # Runs when publish_threads.txt is pushed (its text is the post id), or manually.
-# Editing threads_text.txt alone does NOT post anything.
+# Editing threads_text.txt or threads_image.txt alone does NOT post anything.
 # The same publish_threads.txt text is never posted twice (tracked in .last_posted_threads).
 on:
   push:
@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       confirm:
-        description: 'Type yes to publish threads_text.txt'
+        description: 'Type yes to publish threads_text.txt with its matching contact card, if set'
         required: true
         default: 'no'
 
@@ -36,7 +36,7 @@ jobs:
             echo "skip=false" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Publish text post
+      - name: Publish Threads post
         if: steps.chk.outputs.skip != 'true'
         shell: pwsh
         env:
