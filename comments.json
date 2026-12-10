@@ -1,7 +1,15 @@
 {
-  "fetched_at": "2026-12-09T07:32:06.4698038Z",
+  "fetched_at": "2026-12-10T03:41:27.4265517Z",
   "token_fingerprint": "c1e0e033",
   "posts": [
+    {
+      "media_id": "17959208859320512",
+      "permalink": "https://www.instagram.com/p/DgwNTHPkcRT/",
+      "posted": "2026-12-10T03:39:09+00:00",
+      "title": "국내를 여행하는 내국인을 대상으로 여행업을 시작하시나요? 이 경우 국내여행업으로 사업장 관할 시·군·구 등에서 등록을 준비합니다. 법인은 납입자본금, 개인은 영업용 자산평가액이 1,500만 원 이상이어야 하고 사무실의 소유권 또는 사용권을 확보해야 합니다. 한시적으로 750만 원을 적용하던 기간은 2026년 6월 30일에 끝났습니다.",
+      "comments_count": 0,
+      "comments": []
+    },
     {
       "media_id": "18118339550598309",
       "permalink": "https://www.instagram.com/p/DguDAV9kb8j/",
@@ -73,16 +81,6 @@
       "title": "유연근무나 출산·양육 지원 제도를 운영하고 가족친화인증을 준비 중이라면, 최신 공고에서 기업 유형에 맞는 제출서류를 확인하세요.",
       "comments_count": 0,
       "comments": []
-    },
-    {
-      "media_id": "17918739351556090",
-      "permalink": "https://www.instagram.com/p/DgR3Su_FdIw/",
-      "posted": "2026-11-28T08:49:38+00:00",
-      "title": "여행사 창업을 준비하신다면 어떤 고객을 대상으로 어디까지 여행을 기획할지 먼저 정리하세요. 여행업의 구분은 여행 지역과 이용 대상에 따라 달라집니다.",
-      "comments_count": 1,
-      "comments": [],
-      "raw_response": "{\"data\":[],\"paging\":{\"cursors\":{\"before\":\"QVFIVHhDVWk5WVUyN0Vjb3JJdWk1ZA3VoUElnLXpCU1A0ZA0wxOE02T1ZAkMmEzcWhTNFhfVkVDdlA1QlEzWUZAoenpQNk13dmNxUC0zRlUyWGY0WW53UXRFS2tn\",\"after\":\"QVFIVHhDVWk5WVUyN0Vjb3JJdWk1ZA3VoUElnLXpCU1A0ZA0wxOE02T1ZAkMmEzcWhTNFhfVkVDdlA1QlEzWUZAoenpQNk13dmNxUC0zRlUyWGY0WW53UXRFS2tn\"}}}",
-      "raw_expand": "{\"id\":\"17918739351556090\"}"
     }
   ]
 }
