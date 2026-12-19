@@ -1,5 +1,6 @@
 # Threads publisher (Threads API). Reads the post text from threads_text.txt.
-# A threads_image.txt marker matching publish_threads.txt attaches the Instagram contact card.
+# A matching threads_image.txt marker attaches the Instagram contact card by default.
+# A second marker line of "standalone" selects threads_cover.jpg.
 # Token comes from the THREADS_TOKEN environment variable, or you are asked to type it (hidden).
 # -Yes skips the confirmation prompt (used by GitHub Actions).
 param([switch]$Yes)
@@ -23,17 +24,25 @@ $media = @{ media_type = "TEXT"; text = $text }
 $imageMarkerPath = Join-Path $PSScriptRoot "threads_image.txt"
 if (Test-Path -LiteralPath $imageMarkerPath -PathType Leaf) {
     $orderKey = (Get-Content -LiteralPath (Join-Path $PSScriptRoot "publish_threads.txt") -Raw -Encoding UTF8).Trim()
-    $imageKey = (Get-Content -LiteralPath $imageMarkerPath -Raw -Encoding UTF8).Trim()
-    if ($imageKey -and $imageKey -ceq $orderKey) {
-        $manifest = @(Get-Content -LiteralPath (Join-Path $PSScriptRoot "cards_jpg/card_count.txt") -Encoding UTF8)
-        $cardPath = "cards_jpg/card_6.jpg"
-        if ($manifest.Count -ne 2 -or $manifest[0] -cne $orderKey -or $manifest[1] -ne "6" -or
-            -not (Test-Path -LiteralPath (Join-Path $PSScriptRoot $cardPath) -PathType Leaf)) {
-            throw "The Instagram contact card for this Threads post is missing."
+    $marker = ([string](Get-Content -LiteralPath $imageMarkerPath -Raw -Encoding UTF8)).Trim() -split "\r?\n"
+    if ($marker[0] -and $marker[0] -ceq $orderKey) {
+        if ($marker.Count -eq 2 -and $marker[1] -ceq "standalone") {
+            $imagePath = "threads_cover.jpg"
+        } elseif ($marker.Count -eq 1) {
+            $manifest = @(Get-Content -LiteralPath (Join-Path $PSScriptRoot "cards_jpg/card_count.txt") -Encoding UTF8)
+            if ($manifest.Count -ne 2 -or $manifest[0] -cne $orderKey -or $manifest[1] -ne "6") {
+                throw "The Instagram contact card for this Threads post is missing."
+            }
+            $imagePath = "cards_jpg/card_6.jpg"
+        } else {
+            throw "The Threads image marker has an invalid format."
+        }
+        if (-not (Test-Path -LiteralPath (Join-Path $PSScriptRoot $imagePath) -PathType Leaf)) {
+            throw "The image for this Threads post is missing: $imagePath"
         }
         $ref = if ($env:GITHUB_SHA) { $env:GITHUB_SHA } else { "main" }
         $media.media_type = "IMAGE"
-        $media.image_url = "https://raw.githubusercontent.com/saiby1300-sketch/leejongrim/$ref/$cardPath"
+        $media.image_url = "https://raw.githubusercontent.com/saiby1300-sketch/leejongrim/$ref/$imagePath"
     }
 }
 
@@ -50,7 +59,7 @@ function Invoke-TH($method, $path, $params) {
 $me = Invoke-TH "GET" "me" @{ fields = "id,username" }
 Write-Host "Account : @$($me.username)"
 Write-Host "Length  : $($text.Length) chars"
-if ($media.image_url) { Write-Host "Image   : Instagram card 6" }
+if ($media.image_url) { Write-Host "Image   : $imagePath" }
 Write-Host "Text    :"
 Write-Host $text
 Write-Host ""
