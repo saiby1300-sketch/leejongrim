@@ -1,1 +1,2 @@
-gemini-sns-000143
+gemini-sns-000182
+standalone
