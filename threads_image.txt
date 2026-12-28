@@ -1,2 +1,2 @@
-gemini-sns-000182
+gemini-sns-000183
 standalone
